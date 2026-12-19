@@ -24,3 +24,93 @@ html {
 ::-webkit-scrollbar-thumb:hover {
   background: #71717a;
 }
+
+
+@keyframes aurora {
+  0% {
+    transform: translate(-120px, -80px) scale(1);
+  }
+  50% {
+    transform: translate(120px, 80px) scale(1.15);
+  }
+  100% {
+    transform: translate(-120px, -80px) scale(1);
+  }
+}
+
+.animate-aurora {
+  animation: aurora 18s ease-in-out infinite;
+}
+
+@keyframes aurora2 {
+  0% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(-180px, 140px);
+  }
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+.animate-aurora2 {
+  animation: aurora2 22s ease-in-out infinite;
+}
+
+@keyframes aurora3 {
+  0% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(180px, -120px);
+  }
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+.animate-aurora3 {
+  animation: aurora3 25s ease-in-out infinite;
+}
+
+@keyframes twinkle {
+  0% {
+    opacity: .2;
+    transform: scale(.6);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.8);
+  }
+  100% {
+    opacity: .2;
+    transform: scale(.6);
+  }
+}
+
+.animate-twinkle {
+  animation: twinkle linear infinite;
+}
+
+@keyframes meteor {
+  0% {
+    transform: translate(0,0) rotate(-45deg);
+    opacity:0;
+  }
+  10% {
+    opacity:1;
+  }
+  100% {
+    transform: translate(-700px,700px) rotate(-45deg);
+    opacity:0;
+  }
+}
+
+.meteor{
+    position:absolute;
+    width:180px;
+    height:2px;
+    background:linear-gradient(90deg,#fff,#EF5D12,transparent);
+    animation:meteor 8s linear infinite;
+}

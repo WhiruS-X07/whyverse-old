@@ -195,7 +195,7 @@ const Header = () => {
 
           {/* Login */}
           <Link
-            to=""
+            to="/login"
             className="flex items-center gap-2 rounded-full bg-[#EF5D12] px-5 py-2.5 font-semibold text-white transition-all duration-300 hover:scale-105 hover:bg-[#F97316]"
           >
             <svg
@@ -438,7 +438,7 @@ const Header = () => {
 
             {/* Login */}
             <Link
-              to=""
+              to="/login"
               className="mt-2 flex items-center justify-center gap-2 rounded-xl bg-[#EF5D12] py-3 font-semibold text-white transition-all duration-300 hover:bg-[#F97316]"
             >
               <svg

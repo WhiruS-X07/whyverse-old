@@ -9,6 +9,7 @@ import {
   Details,
   PersonDetails,
   View,
+  Login,
 } from "./pages/pages";
 
 const router = createBrowserRouter([
@@ -43,6 +44,10 @@ const router = createBrowserRouter([
       {
         path: "view/:type/:category",
         element: <View />,
+      },
+      {
+        path: "login",
+        element: <Login />,
       },
     ],
   },
